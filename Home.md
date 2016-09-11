@@ -1,0 +1,13 @@
+# ASP.NET Core 1.0 Localization Demo for Web Applications
+
+This project demonstrates localization demo.
+
+1. Localization with ```IStringLocalizer```
+2. Localization with ```IHtmlLocalizer```
+3. Localization with ```IViewLocalizer```
+4. Localization using shared resource file
+5. Localization using per class controller resource file
+6. Localization of error messages for a view model
+7. Localization of the Display attribute of a model property using prior ASP.NET Core 1.0 resources
+
+
