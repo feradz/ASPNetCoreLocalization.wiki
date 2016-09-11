@@ -10,6 +10,7 @@ This project demonstrates localization demo.
 6. Localization of error messages for a view model
 7. Localization of the Display attribute of a model property using prior ASP.NET Core 1.0 resources
 
+# Download
 
 Get the latest version of the code from here - [download](https://github.com/feradz/ASPNetCoreLocalization)
 
