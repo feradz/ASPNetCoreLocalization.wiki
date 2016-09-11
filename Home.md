@@ -11,3 +11,5 @@ This project demonstrates localization demo.
 7. Localization of the Display attribute of a model property using prior ASP.NET Core 1.0 resources
 
 
+Get the latest version of the code from here - [download](https://github.com/feradz/ASPNetCoreLocalization)
+
