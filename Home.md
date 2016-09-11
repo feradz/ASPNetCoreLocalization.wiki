@@ -10,6 +10,7 @@ This project demonstrates localization demo.
 6. Localization of error messages for a view model
 7. Localization of the Display attribute of a model property using prior ASP.NET Core 1.0 resources
 8. Localization for enums and enum elements using ```EnumHelper```
+9. Localization for Views e.g. View.cshtml View.es-ES.cshtml
 
 # Download
 
