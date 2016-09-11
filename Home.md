@@ -11,6 +11,7 @@ This project demonstrates localization demo.
 7. Localization of the Display attribute of a model property using prior ASP.NET Core 1.0 resources
 8. Localization for enums and enum elements using ```EnumHelper```
 9. Localization for Views e.g. View.cshtml View.es-ES.cshtml
+10. Example of switching culture using cookie and select input ```CookieRequestCultureProvider```
 
 # Download
 
